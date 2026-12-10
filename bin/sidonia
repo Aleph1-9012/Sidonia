@@ -4,7 +4,7 @@
 
 set -Eeuo pipefail
 
-VERSION="1.1.0"
+VERSION="1.1.5"
 ASSET_ROOT="${SIDONIA_ASSET_ROOT:-/usr/local/share/sidonia/themes}"
 INSTALL_ROOT="${SIDONIA_INSTALL_ROOT:-$(dirname "$ASSET_ROOT")}"
 STATE_ROOT="${SIDONIA_STATE_ROOT:-/var/lib/sidonia}"
